@@ -15,6 +15,8 @@ use Magento\Backend\App\Action;
  */
 class Analytics extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Reviews::yotpo_analytics_external';
+
     /**
      * @var AbstractReviews
      */

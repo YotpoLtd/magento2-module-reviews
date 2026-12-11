@@ -16,6 +16,8 @@ use Magento\Framework\App\Config\ScopeConfigInterface;
  */
 class Reviews extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Reviews::yotpo_report_reviews';
+
     /**
      * @var string
      */
