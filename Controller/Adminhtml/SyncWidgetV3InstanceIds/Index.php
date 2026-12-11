@@ -19,6 +19,8 @@ use Magento\Store\Api\StoreWebsiteRelationInterface;
  */
 class Index extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Core::config_sync_reviews';
+
     /**
      * @var ManagerInterface
      */

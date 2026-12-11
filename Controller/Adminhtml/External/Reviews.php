@@ -15,6 +15,7 @@ use Magento\Backend\App\Action;
  */
 class Reviews extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Reviews::yotpo_reviews_external';
 
     /**
      * @var AbstractReviews
